@@ -1,0 +1,381 @@
+[
+{
+  "question": "What does HTML stand for?",
+  "options": [
+    "Hyper Text Markup Language",
+    "High Text Machine Language",
+    "Home Tool Markup Language",
+    "Hyperlinks and Text Markup Language"
+  ],
+  "answer": "Hyper Text Markup Language"
+},
+
+{
+  "question": "Which HTML tag creates a paragraph?",
+  "options": ["<p>", "<para>", "<text>", "<paragraph>"],
+  "answer": "<p>"
+},
+
+{
+  "question": "Which tag is used for images?",
+  "options": ["<img>", "<image>", "<src>", "<pic>"],
+  "answer": "<img>"
+},
+
+{
+  "question": "Which tag creates a hyperlink?",
+  "options": ["<link>", "<a>", "<href>", "<url>"],
+  "answer": "<a>"
+},
+
+{
+  "question": "Which tag creates a line break?",
+  "options": ["<break>", "<lb>", "<br>", "<newline>"],
+  "answer": "<br>"
+},
+
+{
+  "question": "Which HTML tag creates the largest heading?",
+  "options": ["<h6>", "<head>", "<h1>", "<heading>"],
+  "answer": "<h1>"
+},
+
+{
+  "question": "Which tag creates an unordered list?",
+  "options": ["<ul>", "<ol>", "<li>", "<list>"],
+  "answer": "<ul>"
+},
+
+{
+  "question": "Which tag creates a table row?",
+  "options": ["<td>", "<tr>", "<th>", "<row>"],
+  "answer": "<tr>"
+},
+
+{
+  "question": "Which tag contains page title?",
+  "options": ["<meta>", "<title>", "<head>", "<body>"],
+  "answer": "<title>"
+},
+
+{
+  "question": "Which tag creates a form?",
+  "options": ["<input>", "<form>", "<label>", "<submit>"],
+  "answer": "<form>"
+},
+
+{
+  "question": "What does CSS stand for?",
+  "options": [
+    "Creative Style Sheets",
+    "Computer Style Sheets",
+    "Cascading Style Sheets",
+    "Colorful Style Sheets"
+  ],
+  "answer": "Cascading Style Sheets"
+},
+
+{
+  "question": "Which property changes text color?",
+  "options": ["font-color", "text-color", "color", "background"],
+  "answer": "color"
+},
+
+{
+  "question": "Which property changes background color?",
+  "options": [
+    "bgcolor",
+    "background-color",
+    "background",
+    "color"
+  ],
+  "answer": "background-color"
+},
+
+{
+  "question": "Which CSS property changes font size?",
+  "options": ["font-size", "text-size", "size", "font-style"],
+  "answer": "font-size"
+},
+
+{
+  "question": "Which display property creates flexbox?",
+  "options": ["block", "grid", "flex", "inline"],
+  "answer": "flex"
+},
+
+{
+  "question": "Which property adds space inside element?",
+  "options": ["margin", "padding", "border", "gap"],
+  "answer": "padding"
+},
+
+{
+  "question": "Which property adds outside spacing?",
+  "options": ["margin", "padding", "gap", "spacing"],
+  "answer": "margin"
+},
+
+{
+  "question": "Which property rounds corners?",
+  "options": [
+    "corner-radius",
+    "border-round",
+    "border-radius",
+    "radius"
+  ],
+  "answer": "border-radius"
+},
+
+{
+  "question": "Which property creates shadow?",
+  "options": ["shadow", "text-shadow", "box-shadow", "drop-shadow"],
+  "answer": "box-shadow"
+},
+
+{
+  "question": "Which selector selects element by ID?",
+  "options": [".class", "#id", "*", "tag"],
+  "answer": "#id"
+},
+
+{
+  "question": "Which language adds interactivity to websites?",
+  "options": ["HTML", "CSS", "JavaScript", "Python"],
+  "answer": "JavaScript"
+},
+
+{
+  "question": "Which keyword declares variable?",
+  "options": ["int", "string", "let", "define"],
+  "answer": "let"
+},
+
+{
+  "question": "Which function prints in console?",
+  "options": ["alert()", "console.log()", "prompt()", "write()"],
+  "answer": "console.log()"
+},
+
+{
+  "question": "Which method selects element by ID?",
+  "options": [
+    "querySelector",
+    "getElementById",
+    "selectElement",
+    "findElement"
+  ],
+  "answer": "getElementById"
+},
+
+{
+  "question": "Which operator means strict equality?",
+  "options": ["=", "==", "===", "!="],
+  "answer": "==="
+},
+
+{
+  "question": "Which loop runs while condition is true?",
+  "options": ["for", "while", "foreach", "loop"],
+  "answer": "while"
+},
+
+{
+  "question": "Which array method loops through array?",
+  "options": ["forEach()", "push()", "find()", "slice()"],
+  "answer": "forEach()"
+},
+
+{
+  "question": "Which keyword creates function?",
+  "options": ["function", "method", "func", "define"],
+  "answer": "function"
+},
+
+{
+  "question": "Which event occurs on button click?",
+  "options": ["hover", "scroll", "click", "submit"],
+  "answer": "click"
+},
+
+{
+  "question": "Which method converts JSON to object?",
+  "options": [
+    "JSON.stringify()",
+    "JSON.parse()",
+    "parseJSON()",
+    "convertJSON()"
+  ],
+  "answer": "JSON.parse()"
+},
+
+{
+  "question": "What is React mainly used for?",
+  "options": [
+    "Database",
+    "Frontend UI",
+    "Operating System",
+    "Cybersecurity"
+  ],
+  "answer": "Frontend UI"
+},
+
+{
+  "question": "Who developed React?",
+  "options": ["Google", "Microsoft", "Facebook", "Apple"],
+  "answer": "Facebook"
+},
+
+{
+  "question": "Which hook manages state?",
+  "options": ["useEffect", "useRef", "useState", "useMemo"],
+  "answer": "useState"
+},
+
+{
+  "question": "What does JSX stand for?",
+  "options": [
+    "Java Syntax Extension",
+    "JavaScript XML",
+    "Java XML",
+    "JS Extension"
+  ],
+  "answer": "JavaScript XML"
+},
+
+{
+  "question": "Which command creates React app?",
+  "options": [
+    "npm create",
+    "npx create-react-app",
+    "react-create",
+    "npm install react"
+  ],
+  "answer": "npx create-react-app"
+},
+
+{
+  "question": "What is component in React?",
+  "options": [
+    "Database",
+    "Reusable UI piece",
+    "API",
+    "CSS framework"
+  ],
+  "answer": "Reusable UI piece"
+},
+
+{
+  "question": "Which hook handles side effects?",
+  "options": ["useState", "useRef", "useEffect", "useHook"],
+  "answer": "useEffect"
+},
+
+{
+  "question": "Which prop passes data to components?",
+  "options": ["state", "props", "hooks", "event"],
+  "answer": "props"
+},
+
+{
+  "question": "What is virtual DOM?",
+  "options": [
+    "Real browser DOM",
+    "Database",
+    "React copy of DOM",
+    "API"
+  ],
+  "answer": "React copy of DOM"
+},
+
+{
+  "question": "Which file usually starts React app?",
+  "options": ["app.js", "main.js", "index.js", "server.js"],
+  "answer": "index.js"
+},
+
+{
+  "question": "What does VPN stand for?",
+  "options": [
+    "Virtual Private Network",
+    "Verified Public Network",
+    "Virtual Public Node",
+    "Private Virtual Node"
+  ],
+  "answer": "Virtual Private Network"
+},
+
+{
+  "question": "Which attack steals login credentials?",
+  "options": ["DDoS", "Phishing", "Brute Force", "Spoofing"],
+  "answer": "Phishing"
+},
+
+{
+  "question": "What does HTTPS provide?",
+  "options": [
+    "Encryption",
+    "Faster Internet",
+    "DNS",
+    "VPN"
+  ],
+  "answer": "Encryption"
+},
+
+{
+  "question": "Which malware locks files for money?",
+  "options": ["Trojan", "Virus", "Ransomware", "Spyware"],
+  "answer": "Ransomware"
+},
+
+{
+  "question": "Which tool scans ports?",
+  "options": ["Photoshop", "Nmap", "Excel", "Chrome"],
+  "answer": "Nmap"
+},
+
+{
+  "question": "What is firewall used for?",
+  "options": [
+    "Cooking",
+    "Network protection",
+    "Video editing",
+    "Gaming"
+  ],
+  "answer": "Network protection"
+},
+
+{
+  "question": "What does SQL Injection target?",
+  "options": [
+    "Database",
+    "CSS",
+    "Hardware",
+    "Operating System"
+  ],
+  "answer": "Database"
+},
+
+{
+  "question": "Which attack overloads servers?",
+  "options": ["Phishing", "DDoS", "SQL Injection", "Spoofing"],
+  "answer": "DDoS"
+},
+
+{
+  "question": "Which protocol transfers files securely?",
+  "options": ["HTTP", "FTP", "SFTP", "SMTP"],
+  "answer": "SFTP"
+},
+
+{
+  "question": "What is brute force attack?",
+  "options": [
+    "Guessing passwords repeatedly",
+    "Video editing",
+    "Database backup",
+    "Antivirus scanning"
+  ],
+  "answer": "Guessing passwords repeatedly"
+}
+]
